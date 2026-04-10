@@ -44,13 +44,13 @@
 
 .blog-card__title {
   color: var(--color-950);
-  font-size: 1.25rem;
+  font-size: clamp(1.25rem, 1.1364rem + 0.5682vw, 1.5rem);
   font-weight: 900;
 }
 
 .blog-card__desc {
   color: var(--color-500);
-  font-size: 0.875rem;
+  font-size: clamp(0.875rem, 0.8182rem + 0.2841vw, 1rem);
   font-weight: 500;
   margin-bottom: 1.5rem;
 }
@@ -64,4 +64,5 @@
 .blog-card__owner p {
   color: var(--color-950);
   font-weight: 900;
+  font-size: 1rem;
 }
