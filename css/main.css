@@ -43,4 +43,8 @@ img {
 body {
   font-family: "Figtree", sans-serif;
   background-color: var(--accent-color);
+
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
 }
