@@ -1,0 +1,31 @@
+:root {
+  --accent-color: hsl(47, 88%, 63%);
+  --card-bg: hsl(0, 0%, 100%);
+  --color-500: hsl(0, 0%, 42%);
+  --color-950: hsl(0, 0%, 7%);
+}
+
+*,
+*::after,
+*::before {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+img {
+  display: block;
+  height: auto;
+  max-width: 100%;
+}
+
+@font-face {
+  font-family: "Figtree";
+  src: url("../assets/fonts/Figtree-VariableFont_wght.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: "Figtree", sans-serif;
+}
