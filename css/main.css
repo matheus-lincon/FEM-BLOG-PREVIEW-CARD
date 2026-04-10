@@ -28,4 +28,5 @@ img {
 
 body {
   font-family: "Figtree", sans-serif;
+  background-color: var(--accent-color);
 }
